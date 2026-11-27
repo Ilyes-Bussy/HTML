@@ -5,6 +5,10 @@ header{
     background-color: grey;
 }
 
+header :hover{
+    color: white;
+}
+
 .haut-de-page{
     color: black;
     text-decoration: none;
